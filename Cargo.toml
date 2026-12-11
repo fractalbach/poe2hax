@@ -1,0 +1,27 @@
+[package]
+name = "poe2-unpack"
+version = "0.1.0"
+edition = "2024"
+description = "Read-only Path of Exile 2 Bundles2 asset unpacker, text prober, and schema-verified .datc64 decoder"
+
+[dependencies]
+anyhow = "1.0"
+brotli = "7.0"
+clap = { version = "4.5", features = ["derive"] }
+ddsfile = "0.5"
+globset = "0.4"
+half = "2.7"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+image_dds = { version = "0.7", default-features = false, features = ["ddsfile", "image"] }
+indicatif = "0.17"
+oozextract = "0.5"
+rayon = "1.10"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+rusqlite = { version = "0.34", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

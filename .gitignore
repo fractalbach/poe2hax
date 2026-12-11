@@ -1,0 +1,24 @@
+# Rust build artifacts
+/target/
+
+# Extracted game assets, caches, schemas, and converted outputs
+/extracted/
+/schemas/
+/cache/
+*.sqlite
+*.db
+*.dds
+*.png
+*.obj
+*.mtl
+*.glb
+*.gltf
+*.bin
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
